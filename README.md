@@ -85,6 +85,32 @@ Salom! Men **Akobir Temirov** — O'zbekistonlik dasturchiman. Interfeysdan tort
 
 ---
 
+## 🏆 Highlighted project
+
+<table>
+<tr>
+<td width="55%">
+<a href="https://conturavia.uz"><img src="https://raw.githubusercontent.com/akobirdev-collab/conturavia/main/docs/screenshots/home.jpg" alt="ConTuravia website"></a>
+</td>
+<td>
+
+### ✈️ [ConTuravia](https://github.com/akobirdev-collab/conturavia)
+
+**Live production website** for a travel agency in Tashkent.
+
+- 🌍 3 languages — UZ · EN · RU, 51 pages
+- 🐍 Custom **Python static site generator** + JSON content
+- 🔎 SEO, schema.org, accessibility, CSP security
+- 📩 PHP lead form → **Telegram bot**
+
+🔗 **[conturavia.uz](https://conturavia.uz)** &nbsp;·&nbsp; 📂 **[Source code](https://github.com/akobirdev-collab/conturavia)**
+
+</td>
+</tr>
+</table>
+
+---
+
 ## 🌟 Featured projects
 
 | Project | Description | Stack | Live |
