@@ -8,7 +8,6 @@
 
 <a href="https://www.linkedin.com/in/akobirdev"><img src="https://img.shields.io/badge/LinkedIn-akobirdev-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="https://conturavia.uz"><img src="https://img.shields.io/badge/Live_project-conturavia.uz-FE6A00?style=for-the-badge&logo=googlechrome&logoColor=white" alt="conturavia.uz"></a>
-<a href="mailto:akobirtemirow@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
 </div>
 
