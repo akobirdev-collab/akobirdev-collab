@@ -2,9 +2,9 @@
 
 # 👋 Hi, I'm Akobir Temirov
 
-**Unity Game Developer · Frontend Developer · Backend & Python Developer · IT Support Specialist**
+### Full Stack Engineer · Python Developer · Game Developer · Prompt Engineer · IT Support Specialist
 
-📍 Uzbekistan &nbsp;|&nbsp; 🎓 IT student &nbsp;|&nbsp; 🌐 English · O'zbekcha · Русский
+📍 Uzbekistan &nbsp;|&nbsp; 🗄️ PostgreSQL / SQL &nbsp;|&nbsp; 🌐 English · O'zbekcha · Русский
 
 </div>
 
@@ -12,35 +12,36 @@
 
 ## 🚀 About me
 
-- 🎮 **Unity Game Developer** — building PC and Android games in Unity / C#
-- 💻 **Frontend Developer** — responsive websites with HTML, CSS, SCSS, Tailwind, Bootstrap and JavaScript
-- ⚙️ **Backend Developer** — Python, APIs and server-side logic (PHP forms, Telegram integration)
-- 🐍 **Python Developer** — algorithms, problem solving and automation scripts
-- 🛠️ **IT Support Specialist** — Linux/Windows administration, virtual machines, networking basics
+I build complete products — from responsive interfaces and server-side logic to databases, games and AI-assisted workflows.
+
+| Role | What I do |
+|---|---|
+| 🌐 **Full Stack Engineer** | Responsive frontends (HTML, CSS/SCSS, Tailwind, Bootstrap, JavaScript) connected to backend logic, forms and APIs |
+| 🐍 **Python Developer** | Clean Python code: algorithms, automation scripts, static site generators, data processing |
+| 🗄️ **Databases** | Relational data modeling and queries with **PostgreSQL** and **SQL** |
+| 🎮 **Game Developer** | PC and Android games in **Unity / C#** — gameplay systems, UI, level design |
+| 🤖 **Prompt Engineer** | Designing effective prompts and AI-assisted development workflows with LLMs |
+| 🛠️ **IT Support Specialist** | Linux / Windows administration, virtual machines, troubleshooting, networking basics |
 
 <details>
 <summary>🇺🇿 <b>O'zbekcha</b></summary>
 
 <br>
 
-Salom! Men **Akobir Temirov** — O'zbekistonlik dasturchiman.
+Salom! Men **Akobir Temirov** — O'zbekistonlik dasturchiman. Interfeysdan tortib server, ma'lumotlar bazasi, o'yinlar va sun'iy intellekt bilan ishlashgacha to'liq mahsulot yarataman.
 
-- 🎮 **Unity Game Developer** — Unity / C# da PC va Android o'yinlar yarataman
-- 💻 **Frontend Developer** — HTML, CSS, SCSS, Tailwind, Bootstrap va JavaScript bilan moslashuvchan saytlar
-- ⚙️ **Backend Developer** — Python, API va server tomoni (PHP formalar, Telegram integratsiyasi)
-- 🐍 **Python Developer** — algoritmlar, masalalar yechish va avtomatlashtirish
-- 🛠️ **IT Support** — Linux/Windows boshqaruvi, virtual mashinalar, tarmoq asoslari
+- 🌐 **Full Stack Engineer** — moslashuvchan frontend va backend logika, formalar, API
+- 🐍 **Python Developer** — algoritmlar, avtomatlashtirish, ma'lumotlarni qayta ishlash
+- 🗄️ **Ma'lumotlar bazasi** — PostgreSQL va SQL bilan ishlash
+- 🎮 **Game Developer** — Unity / C# da PC va Android o'yinlar
+- 🤖 **Prompt Engineer** — LLM uchun samarali promptlar va AI yordamida ishlab chiqish
+- 🛠️ **IT Support** — Linux/Windows boshqaruvi, virtual mashinalar, muammolarni bartaraf etish
 
 </details>
 
 ---
 
 ## 🧰 Tech stack
-
-**Game development**
-<br>
-<img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity">
-<img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#">
 
 **Frontend**
 <br>
@@ -55,7 +56,23 @@ Salom! Men **Akobir Temirov** — O'zbekistonlik dasturchiman.
 <br>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
 <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
+<img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST API">
 <img src="https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Bot API">
+
+**Databases**
+<br>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+<img src="https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQL">
+
+**Game development**
+<br>
+<img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity">
+<img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#">
+
+**AI & Prompt engineering**
+<br>
+<img src="https://img.shields.io/badge/Prompt_Engineering-412991?style=for-the-badge&logo=openai&logoColor=white" alt="Prompt Engineering">
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude">
 
 **Tools & IT support**
 <br>
